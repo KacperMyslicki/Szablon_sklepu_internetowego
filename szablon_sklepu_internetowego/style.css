@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f2f2f7;
+    color: #222;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+    background: #1c1c1e;
+    color: #eee;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 25px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+body.dark header {
+    background: #2c2c2e;
+    border-bottom-color: #444;
+}
+
+.logo {
+    height: 55px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+.dzialania {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.dzialania input {
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+.dzialania input:focus {
+    border-color: #0078ff;
+    outline: none;
+}
+
+body.dark .dzialania input:focus {
+    border-color: #353e48;
+    outline: none;
+}
+
+.dzialania button {
+    padding: 7px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #0078ff;
+    color: white;
+    transition: 0.2s;
+}
+
+body.dark .dzialania button {
+    padding: 7px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background: #44505d;
+    color: white;
+    transition: 0.2s;
+}
+
+.dzialania button:hover {
+    background: #005fcc;
+}
+
+body.dark  .dzialania button:hover {
+    background: #353e48;;
+}
+
+.uklad {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.menu {
+    width: 200px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+body.dark .menu {
+    background: #2c2c2e;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.menu li:hover {
+    background: #0078ff;
+    color: white;
+}
+
+body.dark .menu li:hover {
+    background: #353e48;
+    color: white;
+}
+
+main {
+    flex: 1;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+body.dark main {
+    background: #2c2c2e;
+}
+
+footer {
+    background: #ffffff;
+    color: #444;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+body.dark footer {
+    background: #2c2c2e;
+    color: #ccc;
+    border-top-color: #444;
+}

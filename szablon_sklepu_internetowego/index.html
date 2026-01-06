@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sklep Internetowy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div>
+        <img src="shop.png" alt="Logo sklepu" class="logo">
+    </div>
+
+    <div class="dzialania">
+        <button id="tryby">🌙</button>
+        <input type="text" id="wyszukiwarka" placeholder="Szukaj produktu...">
+        <button onclick="showCart()">🛒 Koszyk</button>
+    </div>
+</header>
+
+<div class="uklad">
+    <aside class="menu">
+        <ul>
+            <li onclick="loadContent('glowna')">Strona główna</li>
+            <li onclick="loadContent('produkty')">Produkty</li>
+            <li onclick="loadContent('o_nas')">O nas</li>
+            <li onclick="loadContent('kontakt')">Kontakt</li>
+        </ul>
+    </aside>
+
+    <main id="tresc">
+        <h2>Witaj w sklepie</h2>
+        <p>Wybierz coś z menu albo użyj wyszukiwarki.</p>
+    </main>
+</div>
+
+<footer>
+    <p>© Created by Kacper Myślicki</p>
+    <p>Regulamin · Polityka prywatności · Kontakt</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
